@@ -1,4 +1,4 @@
-# Akatsuki Clan ☁ — PS4 14.00 / 14.02 Jailbreak Host
+# LION CRACK — PS4 14.00 / 14.02 Project
 
 > **For PS4 firmware 14.00 and 14.02 only.**  
 > Run from your PC on the same network as the console. Nothing is installed on the PS4.
@@ -32,7 +32,7 @@ Custom additions on top of the base exploit:
 
 ## Quick Start
 
-1. Put the whole folder somewhere on your PC (e.g. `C:\AkatsukiAIM\14.02 Jailbreak\`)
+1. Put the whole folder somewhere on your PC (e.g. `C:\LION-CRACK\14.02 Jailbreak\`)
 2. Double-click **`serve.bat`**
 3. The terminal prints two URLs — copy the **PS4 URL** (includes the key)
 4. On your PS4: open the browser and enter that URL, then press **START**
@@ -67,7 +67,7 @@ Open the **Admin panel** URL in any browser on your PC. From there you can:
 |---|---|
 | `serve.bat` | Windows launcher — detects Python, checks everything, starts the server |
 | `server.py` | Custom Python HTTP server: key auth, cookie sessions, admin API |
-| `index.html` | PS4 browser landing page (Akatsuki Clan theme) |
+| `index.html` | PS4 browser landing page (original project theme) |
 | `style.css` | Hacker theme — black/red, green Matrix rain, glitch title |
 | `matrix.js` | Matrix rain canvas animation |
 | `launch.js` | PS4 exploit launcher (countdown → start button → fires exploit) |
@@ -121,7 +121,7 @@ See `TECHNICAL.md` for details.
 - **al-azif** — <https://github.com/al-azif/>  
 - **SiSTRo** — GoldHEN  
 - **TheFlow, ChendoChap, abc, AlAzif, LightningMods, @egycnq** — kernel exploit lineage  
-- **iDntUseModz** — Akatsuki Clan theme, key auth system, admin panel
+- **iDntUseModz** — original project theme, key auth system, admin panel
 
 ## Legal
 
