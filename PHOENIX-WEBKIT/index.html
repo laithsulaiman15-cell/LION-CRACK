@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#04130e">
+<meta name="description" content="LION PHOENIX WebKit compatibility and diagnostics lab">
+<title>LION PHOENIX | WEBKIT LAB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:24px;background:radial-gradient(ellipse at 15% 15%,#087b494d,transparent 42%),radial-gradient(ellipse at 85% 85%,#b8792430,transparent 40%),#04130e;color:#eafff2;font-family:Tahoma,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(0deg,#55ffad09 0 1px,transparent 1px 34px);animation:drift 18s linear infinite}
+@keyframes drift{to{background-position:0 340px}}
+main{width:min(100%,900px);margin:auto}
+header{text-align:center;padding:34px 10px}
+h1{font-size:clamp(30px,6vw,48px);color:#65ffb4;text-shadow:0 0 24px #00d47b55;margin:0}
+.tag{color:#b8d9c7;letter-spacing:.12em;font:12px Arial;margin-top:12px}
+.panel{background:#09251cdd;border:1px solid #238354;border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 16px 45px #0005}
+h2{font-size:18px;color:#7dffc0;margin-top:0}
+.row{padding:10px 0;border-bottom:1px solid #24503c;color:#d5eee0;overflow-wrap:anywhere;font-size:13px}
+button,.back{display:inline-block;background:#087b49;color:white;border:1px solid #3fc58a;border-radius:9px;padding:11px 16px;text-decoration:none;font:inherit;cursor:pointer}
+.note{font-size:12px;line-height:2;color:#b7d8c5}
+footer{text-align:center;color:#7da58e;padding:25px;font-size:11px}
+</style>
+</head>
+<body><main>
+<header><h1>🔥 LION PHOENIX</h1><div class="tag">WEBKIT COMPATIBILITY & DIAGNOSTICS LAB</div></header>
+<section class="panel"><h2>معلومات بيئة المتصفح</h2>
+<div class="row" id="ua"></div><div class="row" id="platform"></div><div class="row" id="language"></div><div class="row" id="screen"></div>
+</section>
+<section class="panel"><h2>اختبارات خصائص الويب</h2><div id="results"></div><button id="run" type="button">إعادة الاختبارات</button></section>
+<section class="panel"><h2>نطاق المختبر</h2><p class="note">هذه الصفحة تنفذ فحوصات توافق غير تدميرية لواجهات الويب القياسية فقط. لا تستغل ثغرات، ولا تحاول تجاوز حماية الجهاز، ولا تستنتج إصدار Firmware من User-Agent. نتائج توفر الواجهات لا تثبت وجود ثغرة أو عدمها.</p><p class="note">النطاق البحثي المستهدف: PS4 firmware 7.00–13.60، مع ضرورة توثيق إصدار النظام يدوياً من إعدادات الجهاز عند إجراء دراسة توافق.</p></section>
+<p><a class="back" href="../">العودة إلى LION CRACK</a></p>
+<footer>LION PHOENIX · RISE · REBUILD · EVOLVE</footer>
+</main>
+<script>
+(function(){
+"use strict";
+function set(id,value){document.getElementById(id).textContent=value;}
+set("ua","User-Agent: "+navigator.userAgent);
+set("platform","Platform: "+(navigator.platform||"غير متاح"));
+set("language","Language: "+(navigator.language||"غير متاح"));
+set("screen","Viewport: "+window.innerWidth+" × "+window.innerHeight);
+function run(){
+var canvas=document.createElement("canvas"),gl=false;
+try{gl=!!(canvas.getContext("webgl")||canvas.getContext("experimental-webgl"));}catch(e){}
+var checks=[
+["Canvas 2D",!!canvas.getContext("2d")],
+["WebGL",gl],
+["WebAssembly",typeof WebAssembly!=="undefined"],
+["Fetch API",typeof window.fetch==="function"],
+["WebSocket",typeof window.WebSocket==="function"],
+["Local Storage",function(){try{var k="phoenix_test";localStorage.setItem(k,"1");localStorage.removeItem(k);return true;}catch(e){return false;}}()],
+["IndexedDB",!!window.indexedDB],
+["Service Worker","serviceWorker" in navigator]
+];
+var out=document.getElementById("results");out.textContent="";
+checks.forEach(function(item){var div=document.createElement("div");div.className="row";div.textContent=item[0]+": "+(item[1]?"متاح":"غير متاح");out.appendChild(div);});
+}
+document.getElementById("run").addEventListener("click",run);run();
+})();
+</script></body></html>
