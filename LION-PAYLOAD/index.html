@@ -2,19 +2,44 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#07140f"><title>LION PAYLOAD | Downloads</title>
+<meta name="theme-color" content="#07140f"><meta name="description" content="LION PAYLOAD - PS5 tools and release tracker">
+<title>LION PAYLOAD | Downloads</title>
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:radial-gradient(ellipse 70% 45% at 50% 0%,#14532d,#07140f 70%);color:#effff3;font-family:Tahoma,Arial,sans-serif}
-main{width:min(100%,900px);margin:auto}header{padding:15px 0 24px;border-bottom:1px solid #6ee7a344}a{color:#b7f7c9}.hero{text-align:center;padding:38px 8px}.hero h1{font-size:34px;margin:8px}.hero p{color:#b7d9c0;line-height:2;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.item{padding:20px;border:1px solid #4ade8066;border-radius:15px;background:#071b12}.item h2{font-size:17px;margin:0 0 10px}.item p{font-size:12px;line-height:2;color:#c2dfc9}.state{display:inline-block;padding:7px 10px;border-radius:8px;background:#193b27;color:#b7f7c9;font-size:11px}
+main{width:min(100%,960px);margin:auto}header{padding:15px 0 24px;border-bottom:1px solid #6ee7a344}a{color:#b7f7c9}.hero{text-align:center;padding:38px 8px}.hero h1{font-size:34px;margin:8px}.hero p{color:#b7d9c0;line-height:2;font-size:13px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0 15px}.toolbar h2{font-size:18px}.muted{font-size:11px;color:#9dc7a8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.item{padding:20px;border:1px solid #4ade8066;border-radius:15px;background:#071b12}.item h2{font-size:17px;margin:0 0 10px}.item p{font-size:12px;line-height:2;color:#c2dfc9}.version{font-size:12px;color:#d9ffe1;margin:10px 0}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.btn{display:inline-block;padding:9px 12px;border-radius:9px;background:#174b2b;border:1px solid #4ade8077;text-decoration:none;font-size:11px}.btn.secondary{background:#10271a;color:#c2dfc9}.state{display:inline-block;padding:7px 10px;border-radius:8px;background:#193b27;color:#b7f7c9;font-size:11px}
 .note{margin-top:18px;padding:15px;border:1px solid #4ade8055;border-radius:12px;color:#c2dfc9;font-size:12px;line-height:2}footer{text-align:center;color:#8db99a;padding:25px 0;font-size:11px}
 </style></head><body><main>
 <header><a href="../">← العودة إلى LION PORTAL</a></header>
-<section class="hero"><div>LION PHOENIX · DOWNLOADS</div><h1>LION PAYLOAD</h1><p>مكتبة تنزيل Payloads وأدوات PlayStation. تُضاف روابط التنزيل بعد التحقق من المصدر والإصدار وسلامة الملف.</p></section>
+<section class="hero"><div>LION PHOENIX · DOWNLOAD LIBRARY</div><h1>LION PAYLOAD</h1><p>روابط المصادر الرسمية وآخر إصدارات أدوات PS5. يتم تحديث معلومات الإصدار تلقائياً عند فتح الصفحة.</p></section>
+<div class="toolbar"><h2>Payload & Tools</h2><span class="muted" id="updated">جارٍ جلب آخر الإصدارات…</span></div>
 <section class="grid">
-<article class="item"><h2>Nano DNS</h2><p>رابط التنزيل سيضاف بعد تحديد المستودع الرسمي والتحقق من الإصدار.</p><span class="state">لم تتم إضافة رابط موثوق</span></article>
-<article class="item"><h2>OnionHEN</h2><p>رابط التنزيل سيضاف بعد تحديد المصدر الرسمي والتحقق من توافقه.</p><span class="state">لم تتم إضافة رابط موثوق</span></article>
-<article class="item"><h2>Payloads Manager</h2><p>رابط التنزيل سيضاف بعد التحقق من المشروع وملفاته.</p><span class="state">لم تتم إضافة رابط موثوق</span></article>
+<article class="item" data-repo="drakmor/nanoDNS"><h2>nanoDNS</h2><p>أداة DNS مخصصة لـ PS5. راجع وصف المطور وتوافق الإصدار قبل الاستخدام.</p><div class="version" id="v-nanoDNS">الإصدار: جارٍ التحقق…</div><span class="state" id="s-nanoDNS">جارٍ فحص المصدر</span><div class="actions"><a class="btn" id="d-nanoDNS" href="https://github.com/drakmor/nanoDNS/releases" target="_blank" rel="noopener">الإصدارات والتنزيل</a><a class="btn secondary" href="https://github.com/drakmor/nanoDNS" target="_blank" rel="noopener">المصدر</a></div></article>
+<article class="item" data-repo="aydencharles/OnionHEN"><h2>OnionHEN</h2><p>بيئة Homebrew وأدوات مساعدة لأجهزة PS5 التي تم تفعيلها مسبقاً. راجع متطلبات المطور.</p><div class="version" id="v-OnionHEN">الإصدار: جارٍ التحقق…</div><span class="state" id="s-OnionHEN">جارٍ فحص المصدر</span><div class="actions"><a class="btn" id="d-OnionHEN" href="https://github.com/aydencharles/OnionHEN/releases" target="_blank" rel="noopener">الإصدارات والتنزيل</a><a class="btn secondary" href="https://github.com/aydencharles/OnionHEN" target="_blank" rel="noopener">المصدر</a></div></article>
+<article class="item" data-repo="itsPLK/ps5-payload-manager"><h2>Payloads Manager</h2><p>لوحة ويب لإدارة ملفات Payload وإضافتها من مصادر خارجية.</p><div class="version" id="v-pldmgr">الإصدار: جارٍ التحقق…</div><span class="state" id="s-pldmgr">جارٍ فحص المصدر</span><div class="actions"><a class="btn" id="d-pldmgr" href="https://github.com/itsPLK/ps5-payload-manager/releases" target="_blank" rel="noopener">الإصدارات والتنزيل</a><a class="btn secondary" href="https://github.com/itsPLK/ps5-payload-manager" target="_blank" rel="noopener">المصدر</a></div></article>
 </section>
-<div class="note"><b>سلامة الملفات:</b> لن نضع روابط تنزيل تخمينية. كل عنصر يحتاج رابط المصدر الأصلي، رقم الإصدار، وبصمة SHA-256 عند توفرها.</div>
-<footer>© LION PHOENIX · LION PAYLOAD</footer></main></body></html>
+<div class="note"><b>التحديث التلقائي:</b> الصفحة تقرأ بيانات آخر إصدار من GitHub Releases API عند فتحها. روابط التنزيل تذهب إلى صفحة الإصدار الرسمية، ولا نقوم بنسخ الملفات التنفيذية أو إعادة استضافتها. إذا تعذر الاتصال بالمصدر، تبقى روابط المستودعات متاحة.</div>
+<footer>© LION PHOENIX · LION PAYLOAD</footer></main>
+<script>
+const entries=[["nanoDNS","drakmor","nanoDNS"],["OnionHEN","aydencharles","OnionHEN"],["pldmgr","itsPLK","ps5-payload-manager"]];
+async function refresh(){
+ const stamp=document.getElementById("updated");
+ await Promise.all(entries.map(async ([id,owner,repo])=>{
+  try{
+   const response=await fetch("https://api.github.com/repos/"+owner+"/"+repo+"/releases/latest",{headers:{Accept:"application/vnd.github+json"}});
+   if(!response.ok)throw new Error("GitHub API "+response.status);
+   const release=await response.json();
+   document.getElementById("v-"+id).textContent="آخر إصدار: "+(release.tag_name||release.name||"غير معروف")+(release.published_at?" · "+release.published_at.slice(0,10):"");
+   const link=document.getElementById("d-"+id);
+   link.href=release.html_url||("https://github.com/"+owner+"/"+repo+"/releases");
+   document.getElementById("s-"+id).textContent=release.prerelease?"إصدار تجريبي":"تم تحديث البيانات";
+  }catch(e){
+   document.getElementById("v-"+id).textContent="تعذر جلب رقم الإصدار";
+   document.getElementById("s-"+id).textContent="روابط المصدر ما زالت متاحة";
+  }
+ }));
+ stamp.textContent="آخر تحقق: "+new Date().toLocaleString("ar");
+}
+refresh();
+</script></body></html>
